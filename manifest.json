@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "ConfluenceCSS",
+  "version": "1.0",
+  "description": "ConfluenceのCSSを指定のスタイルで上書きします。",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon16.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.atlassian.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["*://*.atlassian.net/*"],
+    "js": ["content.js"]
+  }],
+  "web_accessible_resources": [{
+    "resources": ["styles.css"],
+    "matches": ["*://*.atlassian.net/*"]
+  }]
+}

@@ -1,0 +1,98 @@
+.wiki-content h1 {
+  font-family: 'Poppins', sans-serif !important; /* 英字フォント */
+  /*font-size: 3em !important;*/
+  font-weight: 800 !important;
+  color: #fff !important;
+  background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%) !important; /* グラデーション */
+  padding: 0.3em 0.5em !important;
+  border-radius: 8px !important;
+  /*text-align: center !important;*/
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2) !important;
+  /*margin-bottom: 1.5em !important;*/
+}
+.wiki-content h2 {
+  font-family: 'Noto Sans JP', sans-serif !important;
+  /*font-size: 2.5em !important;*/
+  font-weight: 700 !important;
+  color: #333 !important;
+  position: relative !important;
+  padding: 0.3em 0.5em !important;
+  background-color: #e0f2f7 !important; /* 薄い背景色 */
+  border-left: 8px solid #00acc1 !important;
+  /*margin-bottom: 1em !important;*/
+}
+.wiki-content h3 {
+  font-family: 'Noto Sans JP', sans-serif !important;
+  /*font-size: 2em !important;*/
+  font-weight: 600 !important;
+  color: #444 !important;
+  position: relative !important;
+  padding: 0.2em 0.8em !important;
+  background-color: #f5f5f5 !important;
+  border-radius: 5px !important;
+  /*margin-bottom: 0.8em !important;*/
+}
+.wiki-content h3::before {
+  content: ' ' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 10px !important;
+  height: 100% !important;
+  background-color: #ff9800 !important; /* アクセントカラー */
+  border-top-left-radius: 5px !important;
+  border-bottom-left-radius: 5px !important;
+}
+.wiki-content h4 {
+  font-family: 'Noto Sans JP', sans-serif !important;
+  /*font-size: 1.6em !important;*/
+  font-weight: 500 !important;
+  color: #555 !important;
+  padding: 0.4em 0 !important;
+  border-bottom: 2px dashed #999 !important;
+  /*text-align: center !important;*/
+  /*margin-bottom: 0.7em !important;*/
+}
+.wiki-content h5 {
+  font-family: 'Noto Sans JP', sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  color: #666 !important;
+  position: relative !important;
+  padding-left: 1em !important;
+  /*margin-bottom: 0.6em !important;*/
+}
+.wiki-content h5::before {
+  content: '▶' !important; /* 三角などの記号 */
+  color: #78909c !important;
+  position: absolute !important;
+  left: 0 !important;
+  font-size: 0.7em !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+.wiki-content h6 {
+    margin: 6px 0px !important;
+    font-size: 16px !important;
+}
+
+
+.wiki-content p {
+    /*margin: 6px 0px 6px !important;*/ /* 段落前のmargin*/
+    line-height: 20px !important; /* p要素(ノーマルテキスト)の行間が大きいため小さく調整。デフォルトは27.5pxくらい */
+}
+
+/* インラインカード表示を含むp要素の行間を元に戻す */
+.wiki-content p:has(.inlineCardView-content-wrap),
+.wiki-content p:has(span[data-inline-card="true"]) {
+    margin: 6px 0px !important;
+    line-height: 27.5px !important;
+    /* または具体的な値: line-height: 28px !important; */
+}
+
+
+/*箇条書き内のp要素にはmarginを適用しない*/
+.wiki-content ul p,
+.wiki-content ol p{
+    margin:0px !important;
+}
